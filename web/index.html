@@ -15,43 +15,41 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="shell">
-  <aside class="rail" aria-label="Primary navigation">
-    <a class="brand" href="#overview"><img src="./assets/mark.svg" alt=""><span>DIAMOND<span>AFK</span><small>SESSION ENGINE</small></span></a>
-    <div class="rail-caption">WORKSPACE</div>
+  <aside class="rail" aria-label="Game menu">
+    <a class="brand" href="#overview"><img src="./assets/mark.svg" alt=""><span>DIAMOND<span>AFK</span><small>JAVA SESSION CLIENT</small></span></a>
+    
     <nav id="navigation">
-      <button class="nav-btn active" data-tab="overview" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span>Overview</span></button>
-      <button class="nav-btn" data-tab="accounts"><svg viewBox="0 0 24 24"><path d="M5 21v-4l3-3h8l3 3v4M8 3h8v8H8z"/></svg><span>Accounts</span></button>
-      <button class="nav-btn" data-tab="servers"><svg viewBox="0 0 24 24"><path d="M3 3h18v7H3zm0 11h18v7H3zM7 6h1m-1 11h1m4-11h5m-5 11h5"/></svg><span>Servers</span></button>
-      <button class="nav-btn" data-tab="events"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM7 8l4 4-4 4m7 0h3"/></svg><span>Event log</span></button>
-      <button class="nav-btn" data-tab="setup"><svg viewBox="0 0 24 24"><path d="M4 4h6l2 3 2-3h6v16h-6l-2-3-2 3H4zm8 3v10"/></svg><span>Setup guide</span></button>
+      <button class="nav-btn active" data-tab="overview" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span>Home</span></button>
+      <button class="nav-btn" data-tab="accounts" aria-label="Adventurers / Accounts"><svg viewBox="0 0 24 24"><path d="M5 21v-4l3-3h8l3 3v4M8 3h8v8H8z"/></svg><span class="nav-long">Adventurers</span><span class="nav-short" aria-hidden="true">Players</span></button>
+      <button class="nav-btn" data-tab="servers"><svg viewBox="0 0 24 24"><path d="M3 3h18v7H3zm0 11h18v7H3zM7 6h1m-1 11h1m4-11h5m-5 11h5"/></svg><span>Worlds</span></button>
+      <button class="nav-btn" data-tab="events"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM7 8l4 4-4 4m7 0h3"/></svg><span>Journal</span></button>
+      <button class="nav-btn" data-tab="setup"><svg viewBox="0 0 24 24"><path d="M4 4h6l2 3 2-3h6v16h-6l-2-3-2 3H4zm8 3v10"/></svg><span>Setup</span></button>
     </nav>
-    <div class="rail-bottom">
-      <div class="policy-tag"><svg viewBox="0 0 24 24"><path d="m12 2 8 4v7l-8 8-8-8V6zm-4 9 3 3 5-5"/></svg><div>Permission-first<small>No idle evasion</small></div></div>
-      <div class="build-label">DIAMONDAFK / INDEPENDENT CLIENT</div>
-    </div>
+    <div class="rail-bottom"><div class="policy-tag"><span class="mini-shield" aria-hidden="true"></span><div>Java Edition<small>Permission-first</small></div></div></div>
   </aside>
   <div class="workspace">
     <header class="topbar">
-      <div class="crumb"><span>Operations</span><span class="divider">/</span><strong id="page-crumb">Overview</strong></div>
+      <div class="crumb"><span class="pixel-heart" aria-hidden="true"></span><span>DiamondAFK</span><span class="divider">/</span><strong id="page-crumb">Home</strong></div>
       <div class="runtime-pill"><span id="runtime-dot"></span><span id="runtime-label">Runtime not connected</span></div>
       <div class="mode-tag" id="mode-label">LOCAL CONSOLE</div>
     </header>
     <main id="main" tabindex="-1">
       <section class="view" id="view-overview">
-        <div class="intro"><div><div class="eyebrow">MINECRAFT JAVA EDITION / CONTROL STATION</div><h1>Session overview<span class="accent">.</span></h1></div><span class="tick" id="checked-at">Waiting for runtime</span></div>
         <div class="hero">
+          <div class="hero-visual" aria-hidden="true">
+            <div id="voxel-scene" class="scene"><img src="./assets/overworld.svg" alt="" class="scene-fallback"></div>
+          </div>
+          <div class="scene-label" aria-hidden="true">Animated Overworld • Decorative scene, not live POV</div>
           <div class="hero-copy">
-            <span class="hero-label" id="hero-label">CONSOLE READY</span>
-            <h2>Know where your<br>sessions stand.</h2>
+            <div class="hero-label" id="hero-label">CONSOLE READY</div>
+            <div class="hero-brand"><img class="gem-flare" src="./assets/mark.svg" alt=""><h1 class="game-title">DIAMOND<span>AFK</span><small>JAVA SESSION CLIENT</small></h1></div>
             <p id="hero-text">Connect the independent runtime to monitor authorized accounts, network health and session events.</p>
             <button class="primary" id="hero-action">Open runtime setup</button>
             <span id="hero-note" class="hero-note">No simulated online states.</span>
           </div>
-          <div class="hero-visual" aria-hidden="true">
-            <div id="voxel-scene" class="scene"><img src="./assets/diamond-station.svg" alt="" class="scene-fallback"></div>
-            <div class="scene-label"><span class="bracket">[</span> DA / CONTROL NODE <span class="bracket">]</span></div>
-          </div>
+          <div class="world-marker" aria-hidden="true"><span>OVERWORLD</span><span>☀ DAYLIGHT</span></div>
         </div>
+        <div class="inventory-heading"><div><div class="eyebrow">SESSION INVENTORY</div><h2>Journey status <span class="accent">◆</span></h2></div><span class="tick" id="checked-at">Waiting for runtime</span></div>
         <div class="metrics" aria-label="Runtime metrics">
           <article><div><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zm4 10 3 3 7-9"/></svg>Online sessions</div><strong id="metric-online">—</strong><small id="metric-online-note">Runtime unavailable</small></article>
           <article><div><svg viewBox="0 0 24 24"><path d="M8 3h8v8H8zm-5 18v-4l4-3h10l4 3v4z"/></svg>Managed accounts</div><strong id="metric-accounts">—</strong><small id="metric-accounts-note">Awaiting account list</small></article>
@@ -60,18 +58,18 @@
         </div>
         <div class="overview-grid">
           <section class="panel accounts-panel">
-            <header class="panel-head"><div><h2>Session fleet</h2><p>Actual connection state by account.</p></div><button class="text-btn" data-go="accounts">Manage accounts</button></header>
+            <header class="panel-head"><div><h2>Adventurers</h2><p>Actual connection state by account.</p></div><button class="text-btn" data-go="accounts">Manage accounts</button></header>
             <div id="overview-accounts" class="table-wrap"></div>
           </section>
           <section class="panel activity-panel">
-            <header class="panel-head"><div><h2>Recent events</h2><p>Protocol and engine activity.</p></div><button class="text-btn" data-go="events">Full log</button></header>
+            <header class="panel-head"><div><h2>Latest journal entries</h2><p>Protocol and engine activity.</p></div><button class="text-btn" data-go="events">Full log</button></header>
             <div id="overview-events"></div>
           </section>
         </div>
         <footer class="page-foot"><span>Observe sessions. Respect server rules.</span><span>DIAMONDAFK / INDEPENDENT RUNTIME</span></footer>
       </section>
       <section class="view" id="view-accounts" hidden>
-        <div class="intro"><div><div class="eyebrow">SESSION MANAGEMENT</div><h1>Accounts<span class="accent">.</span></h1><p>Assign each account to an approved server and monitor real protocol events.</p></div><button id="new-account" class="primary" hidden>Add account</button></div>
+        <div class="intro"><div><div class="eyebrow">PLAYER INVENTORY</div><h1>Adventurers<span class="accent">◆</span></h1><p>Assign each account to an approved server and monitor real protocol events.</p></div><button id="new-account" class="primary" hidden>Add account</button></div>
         <form id="account-form" class="panel form-panel" hidden>
           <div><h2>Add a managed account</h2><p>Use an internal label, not your Microsoft password.</p></div>
           <label>Account label<input id="account-label" maxlength="80" required placeholder="My Java account"></label>
@@ -86,16 +84,16 @@
         </section>
       </section>
       <section class="view" id="view-servers" hidden>
-        <div class="intro"><div><div class="eyebrow">APPROVED DESTINATIONS</div><h1>Servers<span class="accent">.</span></h1><p>Only operator-configured servers can be assigned. Explicit permission is required.</p></div></div>
+        <div class="intro"><div><div class="eyebrow">APPROVED DESTINATIONS</div><h1>Worlds<span class="accent">◆</span></h1><p>Only operator-configured servers can be assigned. Explicit permission is required.</p></div></div>
         <section class="panel"><header class="panel-head"><div><h2>Server allowlist</h2><p>Read from the independent runtime configuration.</p></div></header><div id="server-table" class="table-wrap"></div></section>
         <section class="info-block"><h2>Connection policy</h2><p>The client never sends artificial movement to avoid inactivity checks. Intentional kicks or idle disconnections do not authorize reconnecting.</p></section>
       </section>
       <section class="view" id="view-events" hidden>
-        <div class="intro"><div><div class="eyebrow">OBSERVABILITY</div><h1>Event log<span class="accent">.</span></h1><p>Connection changes, errors and session lifecycle events.</p></div><button class="secondary" id="refresh-events">Refresh</button></div>
+        <div class="intro"><div><div class="eyebrow">ADVENTURE HISTORY</div><h1>Journal<span class="accent">◆</span></h1><p>Connection changes, errors and session lifecycle events.</p></div><button class="secondary" id="refresh-events">Refresh</button></div>
         <section class="panel"><header class="panel-head"><div><h2>Runtime activity</h2><p>Newest observed events first.</p></div><label class="filter-label">Filter <input id="event-filter" type="search" placeholder="Account, event, message"></label></header><div id="event-table" class="table-wrap"></div></section>
       </section>
       <section class="view" id="view-setup" hidden>
-        <div class="intro"><div><div class="eyebrow">START HERE</div><h1>Runtime setup<span class="accent">.</span></h1><p>Start the independent session service in your own authorised environment.</p></div></div>
+        <div class="intro"><div><div class="eyebrow">START HERE</div><h1>Runtime setup<span class="accent">◆</span></h1><p>Start the independent session service in your own authorised environment.</p></div></div>
         <div id="runtime-auth" class="panel form-panel" hidden><div><h2>Unlock the local console</h2><p>Enter the runtime's operator API token. It stays in this browser tab's memory and is sent only to the same runtime origin. Never enter a Microsoft password.</p></div><form id="token-form"><label>Operator API token<input id="token-input" type="password" autocomplete="off" required></label><div class="button-row"><button class="primary" type="submit">Connect runtime</button><button class="secondary" type="button" id="lock-runtime">Lock console</button></div></form><p class="muted">Sign in to Microsoft only through the official device authorization flow presented by your local session service.</p></div>
         <div id="preview-guide" class="info-block"><h2>Hosted preview, no runtime connection</h2><p>This private web site is a visual preview. It will never connect to a Minecraft account, send session commands or ask for an operator token. Run the delivered source locally or on your authorized Linux host to use the real console.</p></div>
         <div class="setup-grid">

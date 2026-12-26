@@ -3,7 +3,7 @@ const secure = location.protocol === 'https:' || ['localhost','127.0.0.1','[::1]
 const hosted = document.querySelector('meta[name="diamondafk-runtime"]').content === 'preview' || location.hostname.endsWith('.chatgpt.site') || window.DIAMOND_LOCAL_RUNTIME !== true || !secure;
 const activeStates = new Set(['authenticating','connecting','online','retry_wait','stopping']);
 let token = '', data = null, servers = [], selectedAccount = null, selectedDetail = 'chat', currentTab='overview', fetching=false, generation=0, toastTimer, viewerCleanup=null, detailRequest=0, detailBusy=false, detailIdentity='', detailSignature='', serverLoaded=false;
-const navNames={overview:'Overview',accounts:'Accounts',servers:'Servers',events:'Event log',setup:'Setup guide'};
+const navNames={overview:'Home',accounts:'Adventurers',servers:'Worlds',events:'Journal',setup:'Setup'};
 const connected=()=>!hosted && !!token && data!==null;
 const set=(id,text)=>{ $(id).textContent=text; };
 function el(tag,text,cls){const x=document.createElement(tag);if(text!==undefined&&text!==null)x.textContent=String(text);if(cls)x.className=cls;return x;}
