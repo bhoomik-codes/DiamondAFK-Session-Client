@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+.env
+servers.json
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+web/assets/three.module.min.js
+web/assets/three.core.min.js

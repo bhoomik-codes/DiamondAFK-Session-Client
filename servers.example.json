@@ -1,0 +1,15 @@
+[
+  {
+    "id": "my-authorized-server",
+    "label": "My authorized Java server",
+    "host": "minecraft.example.invalid",
+    "port": 25565,
+    "version": "1.21.4",
+    "authorization": "Replace with documented operator authorization before enabling this entry.",
+    "allowReconnect": false,
+    "allowChat": false,
+    "allowInventory": false,
+    "allowPlayerInfo": false,
+    "allowViewer": false
+  }
+]
